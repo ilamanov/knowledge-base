@@ -1,0 +1,8 @@
+.tmp/
+.env
+node_modules/
+auth/
+
+.agents/
+.claude
+skills-lock.json
